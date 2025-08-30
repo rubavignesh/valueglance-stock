@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root { color-scheme: light; }
+
+
+/* Simple spinner */
+.loader { @apply inline-block h-5 w-5 animate-spin rounded-full border-2 border-gray-300 border-t-transparent; }
+
+
+/* Modal backdrop */
+.backdrop { @apply fixed inset-0 bg-black/50 z-40; }
